@@ -180,6 +180,6 @@ Please refer to [CONTRIBUTING.md](.github/CONTRIBUTING.md).
 
 ## License
 
-This project is published under the MIT license, for more details, view the [LICENSE](.github/LICENSE).
+This project is published under the MIT license, for more details, view the [LICENSE](LICENSE).
 
 _<p align="center"><sub>©2026 – Ethan Miao - MIT License</sub></p>_
