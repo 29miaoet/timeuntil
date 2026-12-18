@@ -865,9 +865,9 @@
   },
   "2026-12-18": {
     "date": "2026-12-18",
-    "hasSchool": false,
+    "hasSchool": true,
     "timeSlot": "Early Dismissal",
-    "status": "No School",
+    "status": "Normal School Day",
     "holidays": ["Last day of classes before Winter Break"],
     "dayInfo": ["Last day of classes before Winter Break"]
   },
